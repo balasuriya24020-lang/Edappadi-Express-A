@@ -1,7 +1,0 @@
-name: Build EDAPPADI EXPRESS APK
-
-on:
-  push:
-    branches:
-      - main
-  workflow_dispatch:
